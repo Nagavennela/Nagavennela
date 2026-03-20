@@ -1,4 +1,4 @@
-# Hi 👋 I'm Nagavennela
+# Hi 👋 I'm Eerla Nagavennela
 
 💻 Aspiring Front-End Developer  
 🌱 Currently learning HTML, CSS and JavaScript  
